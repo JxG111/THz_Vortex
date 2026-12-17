@@ -1,0 +1,28 @@
+# Local inputs and results
+data/
+runs/
+saved_models/
+*.csv
+*.jpg
+*.jpeg
+*.png
+*.JPG
+*.JPEG
+*.PNG
+*.npy
+*.npz
+*.h5
+*.keras
+*.mat
+*.tif
+*.tiff
+*.zip
+
+# Local environments and notebook state
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db
