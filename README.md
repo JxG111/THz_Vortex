@@ -2,7 +2,7 @@
 
 ## THz vortex field recognition for ranging and spin-dependent information transmission
 
-[中文使用说明](README.zh-CN.md)
+
 
 This repository contains the image classification workflow associated with the manuscript
 
